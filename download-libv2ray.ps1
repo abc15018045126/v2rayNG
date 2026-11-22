@@ -1,9 +1,9 @@
 param(
-    [string]$Version = "v0.0.1"
+    [string]$Version = "v3.5.0"
 )
 
 $ErrorActionPreference = "Stop"
-$url = "https://github.com/abc15018045126/AndroidLibXrayLite-rs/releases/download/$Version/libv2ray.aar"
+$url = "https://github.com/abc15018045126/xray-rs-andriod/releases/download/$Version/libv2ray.aar"
 $destDir = Join-Path $PSScriptRoot "v2rayNG-2.3.15\V2rayNG\app\libs"
 $destFile = Join-Path $destDir "libv2ray.aar"
 

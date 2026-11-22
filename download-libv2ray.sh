@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-VERSION="${1:-v0.0.1}"
-URL="https://github.com/abc15018045126/AndroidLibXrayLite-rs/releases/download/${VERSION}/libv2ray.aar"
+VERSION="${1:-v3.5.0}"
+URL="https://github.com/abc15018045126/xray-rs-andriod/releases/download/${VERSION}/libv2ray.aar"
 DEST_DIR="$(cd "$(dirname "$0")" && pwd)/v2rayNG-2.3.15/V2rayNG/app/libs"
 DEST_FILE="${DEST_DIR}/libv2ray.aar"
 

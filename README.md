@@ -4,14 +4,14 @@
 
 ## 核心组件（全部远端引用）
 
-1. **`xray-rs`** (`v3.0.8`): 纯 Rust Xray 核心（含纯 Rust Android TUN + vendored `ipstack`，零 C 依赖）
+1. **`xray-rs`** (`v3.5.0`): 纯 Rust Xray 核心（`unsafe_code = "forbid"`，含纯 Rust Android TUN + vendored `ipstack`，零 C 依赖）
    - GitHub: <https://github.com/abc15018045126/xray-rs>
    - crates.io: `xray-rs`
-2. **`AndroidLibXrayLite-rs`** (`v0.0.1`): 纯 Rust `libv2ray.aar` 适配层（Drop-in 替换 Go `AndroidLibXrayLite`）
-   - GitHub: <https://github.com/abc15018045126/AndroidLibXrayLite-rs>
-   - 预编译 AAR: <https://github.com/abc15018045126/AndroidLibXrayLite-rs/releases/download/v0.0.1/libv2ray.aar>
+2. **`xray-rs-andriod`** (`v3.5.0`): 纯 Rust `libv2ray.aar` 适配层（Drop-in 替换 Go `AndroidLibXrayLite`）
+   - GitHub: <https://github.com/abc15018045126/xray-rs-andriod>
+   - 预编译 AAR: <https://github.com/abc15018045126/xray-rs-andriod/releases/download/v3.5.0/libv2ray.aar>
 3. **`v2rayNG-2.3.15/`**: 原版 v2rayNG 2.3.15 前端（**0 行代码修改**）
-   - Release APK 下载: 见本仓库 [Releases](https://github.com/abc15018045126/v2rayNG/releases/tag/v2.3.15-rs)
+   - Release APK 下载: 见本仓库 [Releases](https://github.com/abc15018045126/v2rayNG/releases/tag/v3.5.0)
 
 ## 从源码构建 APK
 
